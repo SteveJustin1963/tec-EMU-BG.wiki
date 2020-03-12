@@ -1,6 +1,7 @@
 Welcome to the tec-EMU-BG wiki!
 
-** Test journal
+## Test journal
+
 * attempt to install
 * "You'll need to install the driver, google your windows version and how to install an unsigned driver" (BG)
 * "Why does Windows care whether a device driver is signed or unsigned? What is the difference?" 
