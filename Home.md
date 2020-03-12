@@ -11,8 +11,8 @@ Welcome to the tec-EMU-BG wiki!
 
 https://www.totalphase.com/blog/2016/05/windows-care-whether-device-driver-signed-unsigned-difference/
 
+* we know Ben, all good, proceed
+* trying advice from https://www.raymond.cc/blog/loading-unsigned-drivers-in-windows-7-and-vista-64-bit-x64/
 
 
-
-* ">cmd"
-![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/cmd-driver.png)
+ 
