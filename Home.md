@@ -28,6 +28,8 @@ look at device manager, update driver of unknown device in usb list
 * you need RAM, the eprom emulator only emulates the eprom, 
 * if you fit the emulator in the eprom socket, it will place your code from 0000, 
 * when you code in the assembler, you'll usually want to tell it where your code is originating, 
+* more notes in https://github.com/SteveJustin1963/tec-APUS/wiki
+
 
 
  
