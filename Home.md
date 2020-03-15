@@ -16,6 +16,7 @@ https://www.totalphase.com/blog/2016/05/windows-care-whether-device-driver-signe
 * try option 4
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/opt4.png)
 * reboot
+look at device manager, update driver of unknown device in usb list
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
 
 * load driver and transfer ECHO file..worked..pass
