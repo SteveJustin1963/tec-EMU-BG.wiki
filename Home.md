@@ -16,7 +16,17 @@ https://www.totalphase.com/blog/2016/05/windows-care-whether-device-driver-signe
 * try option 4
 ![](https://github.com/SteveJustin1963/tec-APUS/blob/master/pics/opt4.png)
 * reboot
+![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
 
+* load driver and transfer ECHO file..worked..pass
+* placed emu into ram...wrong...needs to go in rom socket
+* BG; 
+  * eprom socket is 0000-07FF, 
+  * RAM is 800-0FFF, 
+  * expansion socket is 1000-17FF, 
+* you need RAM, the eprom emulator only emulates the eprom, 
+* if you fit the emulator in the eprom socket, it will place your code from 0000, 
+* when you code in the assembler, you'll usually want to tell it where your code is originating, 
 
 
  
