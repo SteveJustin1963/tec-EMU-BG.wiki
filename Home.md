@@ -19,8 +19,8 @@ https://www.totalphase.com/blog/2016/05/windows-care-whether-device-driver-signe
 look at device manager, update driver of unknown device in usb list
 ![](https://github.com/SteveJustin1963/tec-EMU-BG/blob/master/pics/load-drive.png)
 
-* load driver and transfer ECHO file..worked..pass
-* placed emu into ram...wrong...needs to go in rom socket
+* load driver and transfer ur ".bin" file
+* if placed emu into ram...wrong...needs to go in rom socket
 * BG; 
   * eprom socket is 0000-07FF, 
   * RAM is 800-0FFF, 
