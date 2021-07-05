@@ -1,6 +1,4 @@
-Welcome to the tec-EMU-BG wiki!
-
-## Test journal
+ 
 
 * attempt to install
 * "You'll need to install the driver, google your windows version and how to install an unsigned driver" (BG)
@@ -60,10 +58,7 @@ the memory map of the TEC-1. For emulation in asm.80, the mycomputer.emu file sh
   * memory.ram.from 0x800
   * memory.ram.to     0x1000
 
-* [This may not solve the problem but it's one source of bugs. Also I created another file in the same folder. It does one thing: prints "Hello World!" over and over. simple.z80
-  * left:   main.z80
-  * right: hello.z80" 
-
+ 
 
 
 
